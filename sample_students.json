@@ -1,0 +1,8 @@
+{
+  "students": [
+    {"name": "Asha", "scores": [82, 91, 87]},
+    {"name": "Ravi", "scores": [76, 80, 84]},
+    {"name": "Meera", "scores": [95, 89, 93]},
+    {"name": "Kabir", "scores": [68, 74, 71]}
+  ]
+}
